@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "dev.tradereroll.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["AbstractContainerMenuMixin", "AbstractVillagerInvoker", "MerchantMenuMixin", "VillagerMixin"],
+  "client": ["AbstractContainerScreenAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

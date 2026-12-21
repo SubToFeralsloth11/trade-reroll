@@ -1,0 +1,10 @@
+{
+  "tradereroll.reroll": "Reroll",
+  "tradereroll.reroll.tooltip": "Give this villager a new set of trades. Shortcut: R",
+  "tradereroll.reroll.locked": "This villager is locked. Unlock it to reroll.",
+  "tradereroll.lock": "Lock",
+  "tradereroll.unlock": "Unlock",
+  "tradereroll.lock.tooltip": "Lock this villager: its trades and job never change again.",
+  "tradereroll.unlock.tooltip": "Locked: trades and job are kept. Click to allow rerolls again.",
+  "key.tradereroll.reroll": "Reroll villager trades"
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "tradereroll",
+  "version": "${version}",
+  "name": "Trade Reroll",
+  "description": "Adds Reroll and Lock buttons to the villager trading screen. Reroll (or press R) gives the villager new trades; Lock keeps its trades and job for good.",
+  "authors": ["SubToFeralsloth11"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "client": ["dev.tradereroll.TradeRerollClient"] },
+  "mixins": ["tradereroll.mixins.json"],
+  "depends": { "fabricloader": ">=0.19", "fabric-api": "*", "minecraft": "${range}" }
+}
